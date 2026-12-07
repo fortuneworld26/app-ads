@@ -3290,4 +3290,4 @@ seedtag.com,6a83252f5a7d8a000798f7ed,RESELLER
 rubiconproject.com,17280,RESELLER,0bfd66d529a55807
 smartadserver.com,3050,RESELLER
 sharethrough.com,6058,RESELLER,d53b998a7bd4ecd2
-
+facebook.com, 2656731674750243, DIRECT, c3e20eee3f780d68
